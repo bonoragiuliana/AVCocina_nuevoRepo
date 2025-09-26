@@ -1,0 +1,20 @@
+
+# archivo de variables de entorno
+.env
+
+# archivos de credenciales de google
+credentials.json
+token.json
+
+# archivo de IDE
+.idea/
+
+# entorno virtual python
+.venv/
+
+# Archivos del sistema operativo
+.DS_Store
+
+# Carpeta SSH
+.ssh/
+EOF
